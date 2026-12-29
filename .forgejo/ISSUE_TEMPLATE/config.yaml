@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Before submitting an issue
+    url: https://codeberg.org/adaures/castopod/src/branch/develop/CONTRIBUTING.md
+    about: "Search existing issues first, then check CONTRIBUTING.md before filing."
+  - name: Security issues
+    url: mailto:security@castopod.org
+    about: "Please report vulnerabilities privately via email; do not open a public issue."

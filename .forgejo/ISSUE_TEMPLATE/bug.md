@@ -1,3 +1,11 @@
+---
+name: Bug report
+about: Create a report to help us resolve a bug
+title: "[Bug]: "
+labels:
+  - Bug
+---
+
 ### Describe the bug
 
 [Summarize the bug encountered concisely]
@@ -32,5 +40,3 @@ logs, and code as it's very hard to read otherwise.
 ### Possible fixes
 
 [If you can, link to the line of code that might be responsible for the problem]
-
-/label ~Bug
