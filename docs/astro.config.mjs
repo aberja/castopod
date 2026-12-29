@@ -102,7 +102,7 @@ export default defineConfig({
         {
           icon: "gitlab",
           label: "Source code",
-          href: "https://code.castopod.org/adaures/castopod",
+          href: "https://codeberg.org/adaures/castopod",
         },
         {
           icon: "github",
@@ -406,7 +406,7 @@ export default defineConfig({
         },
       ],
       editLink: {
-        baseUrl: "https://code.castopod.org/adaures/castopod/-/edit/main/docs/",
+        baseUrl: "https://codeberg.org/adaures/castopod/_edit/main/docs/",
       },
     }),
   ],

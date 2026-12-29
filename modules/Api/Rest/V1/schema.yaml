@@ -32,7 +32,7 @@ info:
 
   license:
     name: AGPL v3
-    url: https://code.castopod.org/adaures/castopod/-/blob/develop/LICENSE.md
+    url: https://codeberg.org/adaures/castopod/raw/branch/develop/LICENSE.md
 paths:
   /podcasts:
     get:

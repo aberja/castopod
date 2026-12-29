@@ -88,7 +88,8 @@
     ]
   },
   "support": {
-    "source": "https://code.castopod.org/adaures/castopod.git",
+    "source": "https://codeberg.org/adaures/castopod.git",
+    "issues": "https://codeberg.org/adaures/castopod/issues",
     "discord": "https://castopod.org/discord"
   },
   "minimum-stability": "dev",

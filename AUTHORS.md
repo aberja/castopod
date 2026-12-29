@@ -1,4 +1,4 @@
 # Authors
 
-- [Benjamin Bellamy](https://code.castopod.org/benjamin) <ben@castopod.org>
-- [Yassine Doghri](https://code.castopod.org/yassine) <yassine@castopod.org>
+- [Benjamin Bellamy](https://codeberg.org/benjaminbellamy) <ben@castopod.org>
+- [Yassine Doghri](https://codeberg.org/yassinedoghri) <yassine@castopod.org>

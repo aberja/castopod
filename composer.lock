@@ -66,7 +66,7 @@
       "version": "v1.0.0",
       "source": {
         "type": "git",
-        "url": "https://code.castopod.org/adaures/ipcat-php",
+        "url": "https://codeberg.org/adaures/ipcat-php",
         "reference": "144fb12141c636b6b4baa72f1f974b388e4994b5"
       },
       "require": {
@@ -86,16 +86,16 @@
         {
           "name": "Benjamin Bellamy",
           "email": "ben@castopod.org",
-          "homepage": "https://code.castopod.org/benjamin"
+          "homepage": "https://codeberg.org/benjaminbellamy"
         },
         {
           "name": "Yassine Doghri",
           "email": "yassine@doghri.fr",
-          "homepage": "https://code.castopod.org/yassine"
+          "homepage": "https://codeberg.org/yassinedoghri"
         }
       ],
       "description": "Categorization of IP Addresses adapted to PHP 5.4+ from https://github.com/client9/ipcat",
-      "homepage": "https://code.castopod.org/adaures/ipcat-php",
+      "homepage": "https://codeberg.org/adaures/ipcat-php",
       "time": "2022-02-24T14:34:54+00:00"
     },
     {
@@ -103,7 +103,7 @@
       "version": "v1.0.1",
       "source": {
         "type": "git",
-        "url": "https://code.castopod.org/adaures/podcast-persons-taxonomy",
+        "url": "https://codeberg.org/adaures/podcast-persons-taxonomy",
         "reference": "d2a6836e32ed013676fd969425e133e0ebb104fc"
       },
       "type": "library",
@@ -120,16 +120,16 @@
         {
           "name": "Benjamin Bellamy",
           "email": "ben@castopod.org",
-          "homepage": "https://code.castopod.org/benjamin"
+          "homepage": "https://codeberg.org/benjaminbellamy"
         },
         {
           "name": "Yassine Doghri",
           "email": "yassine@doghri.fr",
-          "homepage": "https://code.castopod.org/yassine"
+          "homepage": "https://codeberg.org/yassinedoghri"
         }
       ],
       "description": "Generate PHP translation files for CodeIgniter4 from the podcast-namespace's Persons Taxonomy json files.",
-      "homepage": "https://code.castopod.org/adaures/podcast-persons-taxonomy",
+      "homepage": "https://codeberg.org/adaures/podcast-persons-taxonomy",
       "time": "2023-06-22T14:24:55+00:00"
     },
     {

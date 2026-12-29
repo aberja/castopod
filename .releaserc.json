@@ -98,9 +98,8 @@
       }
     ],
     [
-      "@semantic-release/gitlab",
+      "@ribbon-studios/semantic-release-forgejo",
       {
-        "gitlabUrl": "https://code.castopod.org/",
         "assets": [
           {
             "path": "castopod-*.zip",

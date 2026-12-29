@@ -22,7 +22,7 @@ and features.
 ## Translating Castopod
 
 We use [Crowdin](https://translate.castopod.org/) to manage translation files
-for [Castopod](https://code.castopod.org/), the
+for [Castopod](https://codeberg.org/adaures/castopod), the
 [documentation](https://docs.castopod.org/) and the
 [landing](https://castopod.org/) websites.
 
@@ -36,7 +36,7 @@ include your language to Castopod, head into the
 
 ## Using the issue tracker
 
-The [issue tracker](https://code.castopod.org/adaures/castopod/-/issues) is the
+The [issue tracker](https://codeberg.org/adaures/castopod/issues) is the
 preferred channel for [bug reports](#bug-reports),
 [features requests](#feature-requests) and
 [submitting pull requests](#pull-requests).
@@ -103,13 +103,13 @@ the project:
 
    ```bash
    # Clone your fork of the repo into the current directory
-   git clone https://code.castopod.org/<your-username>/castopod.git
+   git clone https://codeberg.org/<your-username>/castopod.git
 
    # Navigate to the newly cloned directory
    cd castopod
 
    # Assign the original repo to a remote called "upstream"
-   git remote add upstream https://code.castopod.org/adaures/castopod.git
+   git remote add upstream https://codeberg.org/adaures/castopod.git
    ```
 
 2. If you cloned a while ago, get the latest changes from upstream:
@@ -150,7 +150,7 @@ the project:
 > [!IMPORTANT]  
 > By submitting a patch, you agree to allow the project owners to license your
 > work under the terms of the
-> [GNU AGPLv3](https://code.castopod.org/adaures/castopod/-/blob/develop/LICENSE.md).
+> [GNU AGPLv3](https://codeberg.org/adaures/castopod/raw/branch/develop/LICENSE.md).
 
 ## Collaborating guidelines
 

@@ -21,7 +21,7 @@ to help you kickstart your contribution.
 1. Clone the Castopod repository by running:
 
    ```bash
-   git clone https://code.castopod.org/adaures/castopod.git
+   git clone https://codeberg.org/adaures/castopod.git
    ```
 
 2. Create a `.env` file with the minimum required config to connect the app to
